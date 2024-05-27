@@ -6,6 +6,8 @@ import subprocess
 from pathlib import Path
 from zipfile import ZipFile
 
+import utils.transport
+import utils.session
 PACKAGE_NAME_REGEX = re.compile(r"package: name='([^']+)'")
 VERSION_CODE_REGEX = re.compile(r"versionCode='([^']+)'")
 VERSION_NAME_REGEX = re.compile(r"versionName='([^']+)'")
